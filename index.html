@@ -282,7 +282,123 @@
       transform: translateY(-2px);
     }
 
-    
+    @media (max-width: 768px) {
+      header {
+        padding: 120px 24px 0;
+        background-image: url("./images/bg-header-mobile.png");
+        background-size: 100% auto;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      header p {
+        margin-bottom: 35px;
+      }
+
+      .download-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .download-buttons a {
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+      }
+
+        .snippets-part {
+        padding-top: 150px;
+      }
+
+      .snippets-part > p {
+        margin-bottom: 60px;
+      }
+
+      .organize-snippets {
+        flex-direction: column;
+        gap: 60px;
+        text-align: center;
+      }
+
+      .computer-image img {
+        max-width: 100%;
+      }
+
+      .snippet-features {
+        max-width: 100%;
+      }
+
+      .feature {
+        margin-bottom: 45px;
+      }
+
+        .access-section {
+        padding-top: 80px;
+      }
+
+      .access-section p {
+        margin-bottom: 60px;
+      }
+
+      .access-section img {
+        max-width: 100%;
+      }
+
+      .workflow-section {
+        padding-top: 100px;
+      }
+
+      .workflow-section > p {
+        margin-bottom: 60px;
+      }
+
+      .workflow-features {
+        flex-direction: column;
+        align-items: center;
+        gap: 55px;
+      }
+
+      .workflow-feature {
+        max-width: 350px;
+      }
+
+        .company-logos {
+        padding: 100px 24px;
+      }
+
+      .logos-container {
+        flex-direction: column;
+        gap: 60px;
+      }
+
+      .logos-container img {
+        max-width: 150px;
+      }
+
+        .download-section {
+        padding: 30px 24px 120px;
+      }
+
+      footer:not(.attribution) {
+        flex-direction: column;
+        gap: 40px;
+        padding: 50px 24px;
+        text-align: center;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+      }
+
+      .social-links {
+        gap: 35px;
+      }
+    }
   </style>
 </head>
 

@@ -35,7 +35,7 @@ Users should be able to:
 ### Links
 
 
-- Live Site URL: [Add your deployed project URL](#)
+- Live Site URL: [https://th3-alpha.github.io/Clipboard-Landing-Page/](#)
 
 ## My Process
 

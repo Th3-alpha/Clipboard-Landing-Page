@@ -34,8 +34,7 @@ Users should be able to:
 
 ### Links
 
-
-- Live Site URL: [https://th3-alpha.github.io/Clipboard-Landing-Page/](#)
+- Live Site URL: [Clipboard Landing Page](https://th3-alpha.github.io/Clipboard-Landing-Page/)
 
 ## My Process
 
